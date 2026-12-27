@@ -266,7 +266,7 @@
       border: 1px solid var(--border);
       box-shadow: 0 12px 32px rgba(12, 19, 48, 0.1);
       border-radius: 999px;
-      padding: 8px 10px 8px 18px;
+      padding: 11px 22px;
     }
 
     .nav-brand {
@@ -941,7 +941,7 @@
     @media (max-width: 720px) {
       .cards-stack { grid-template-columns: 1fr; gap: 14px; }
       .nav-links { display: none; }
-      .floating-nav { padding: 8px 10px 8px 16px; }
+      .floating-nav { padding: 10px 20px; justify-content: center; }
     }
 
     @media (max-width: 600px) {
@@ -1170,7 +1170,6 @@
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </div>
-      <button type="button" class="nav-cta" id="navPrintBtn">Save PDF</button>
     </nav>
   </div>
 
@@ -1771,9 +1770,7 @@
 
       const triggerPrint = () => window.print();
       const heroPrintBtn = document.getElementById('heroPrintBtn');
-      const navPrintBtn = document.getElementById('navPrintBtn');
       if (heroPrintBtn) heroPrintBtn.addEventListener('click', triggerPrint);
-      if (navPrintBtn) navPrintBtn.addEventListener('click', triggerPrint);
 
       const copyBtn = document.getElementById('copyEmailBtn');
       const toast = document.getElementById('toast');
